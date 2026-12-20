@@ -1,5 +1,7 @@
 # lighttrain
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > English · [中文](README.zh-CN.md)
 
 A PyTorch language-model training framework for fast research iteration:
@@ -120,5 +122,5 @@ Everything lives under [`docs/`](docs/README.md) (English + 中文, split by top
 
 ## License
 
-MIT. Built with the assistance of Claude Code （Opus-4.8） and OpenCode（GLM-5.2）; architecture, test design, and
+[MITNC-1.0](LICENSE) (MIT + NO CLAUDE License). Built with the assistance of Claude Code （Opus-4.8） and OpenCode（GLM-5.2）; architecture, test design, and
 quality gates are human-directed.

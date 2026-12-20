@@ -1,5 +1,7 @@
 # lighttrain
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > [English](README.md) · 中文
 
 面向快速研究迭代的 PyTorch 语言模型训练框架：预训练、SFT、偏好学习、在线 RL、蒸馏。
@@ -109,4 +111,4 @@ judge:   { name: verifier, verify_pattern: "\\d+" }   # → reward_fn
 
 ## 许可
 
-MIT。借助 Claude Code 实现；架构、测试设计与质量门由人类主导。
+[MITNC-1.0](LICENSE)（MIT + NO CLAUDE License）。借助 Claude Code 实现；架构、测试设计与质量门由人类主导。
